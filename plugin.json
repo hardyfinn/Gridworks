@@ -9,15 +9,15 @@
   "authorUrl": "",
   "pluginUrl": "",
   "manualUrl": "",
-  "sourceUrl": "https://github.com/hardyfinn/Gridworks",
   "donateUrl": "",
   "changelogUrl": "",
   "modules": [
     {
       "slug": "GridDrums",
       "name": "GridDrums",
-      "description": "Six-track, sixteen-step trigger sequencer played from a monome grid (via serialosc) or the on-screen grid, with 16 pattern slots that change at the next bar",
+      "description": "[Controller + Sequencer] Six-track, sixteen-step trigger sequencer played from a monome grid (via serialosc) or the on-screen grid, with 16 pattern slots that change at the next bar",
       "tags": [
+        "Controller",
         "Sequencer",
         "Drum",
         "Hardware clone"
@@ -26,8 +26,9 @@
     {
       "slug": "LessConcepts",
       "name": "LessConcepts",
-      "description": "Cellular-automaton melody sequencer for two voices, after the norns script less concepts by dan derks and linus schrab: monome grid control, 16 snapshots with cycling, CV and gate outputs",
+      "description": "[Controller + Sequencer] Cellular-automaton melody sequencer for two voices, after the norns script less concepts by dan derks and linus schrab: monome grid control, 16 snapshots with cycling, CV and gate outputs",
       "tags": [
+        "Controller",
         "Sequencer",
         "Random",
         "Quantizer"
@@ -36,7 +37,7 @@
     {
       "slug": "GridKeys",
       "name": "GridKeys",
-      "description": "Push-style note keyboard on a monome grid: notes from the bottom-left, the same note in several places, In Key or Chromatic, 26 scales, chord pads (shape, extensions, inversions, voicing), a 10-slot chord memory playable by CV, strum, latch, poly and mono outputs",
+      "description": "[Controller] Push-style note keyboard on a monome grid: notes from the bottom-left, the same note in several places, In Key or Chromatic, 26 scales, chord pads (shape, extensions, inversions, voicing), a 10-slot chord memory playable by CV, strum, latch, poly and mono outputs",
       "tags": [
         "Controller",
         "Polyphonic",
@@ -46,8 +47,10 @@
     {
       "slug": "GridMutes",
       "name": "GridMutes",
-      "description": "18-channel clocked performance mutes for audio, CV or triggers, played from a monome grid: cue and lock, solo, A/B toggle pairs, stereo pairs, invert, 16 scenes with CV select, click-free fades, signal activity on the grid, submix of unpatched channels",
+      "description": "[Controller] 18-channel clocked performance mutes for audio, CV or triggers, played from a monome grid: cue and lock, solo, A/B toggle pairs, stereo pairs, invert, 16 scenes with CV select, click-free fades, signal activity on the grid, submix of unpatched channels",
       "tags": [
+        "Controller",
+        "Switch",
         "Mixer",
         "Utility",
         "Hardware clone"
